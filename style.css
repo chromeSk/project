@@ -1,0 +1,94 @@
+@import url(https://fonts.googleapis.com/css?family=Montserrat:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic);
+
+body {
+    font-family: Montserrat;
+    margin: 0;
+    padding: 0;
+}
+
+.logo {
+    width: 130px;
+    height: 75px;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    height: 100px;
+    align-items: center;
+    background-color: aliceblue;
+    border-bottom: 2px solid black;
+}
+.menu {
+    display: flex;
+    gap: 20px;
+  
+}
+.menu a{
+    text-decoration: none;
+}
+.cart {
+    background-color: #fff;
+    border: 2px solid black;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: 700;
+}
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 120px;
+    height: 400px;
+    background-color: aliceblue;
+}
+.comp-img {
+    display: flex;
+    justify-content: flex-end;
+    flex-direction: row;
+    width: 200px;
+    height: 200px;
+}
+.btn {
+    text-decoration: none;
+    color: black;
+    padding: 10px;
+    background-color: azure;
+    border: 1px solid black;
+    border-radius: 20px;
+}
+.cards {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    background-color: aliceblue;
+}
+.card {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    width: 200px;
+    height: 300px;
+    flex-direction: column;
+    border-radius: 30px;
+    background-color: #fff;
+    padding: 20px;
+    position: relative;
+    box-shadow: 21px 18px 15px -3px rgba(0,0,0,0.1);
+}
+
+.label {
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    width: 50px;
+    height: 50px;
+    background-color: red;
+    border-radius: 50%;
+    font-weight: 700;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
